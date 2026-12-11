@@ -55,7 +55,7 @@ Led a hands-on machine learning workshop for 150+ students; designed the lab mod
 - **4 granted Indian patents** (2 more pending)
 - **Research paper** accepted at ICMLDE 2026 (PRISM)
 - **LeetCode Guardian**: max rating 2241, top 0.74%, global rank 120 in Biweekly Contest 196
-- **CodeChef 3★** (global rank 180, Starters 257) · **GeeksforGeeks 3★** (max 1756)
+- **CodeChef 3★** (max 1725, global rank 180 in Starters 257) · **GeeksforGeeks 3★** (max 1756)
 - Speaker at **[TEDx MITAOE](https://www.youtube.com/watch?v=Mv2EraAPgdc)** and at the International Women's Day event by **WTM and GDG Pune**
 - Featured in a **United Nations film** on the clean water issue
 - **Baker Hughes Hackathon** finalist, 2025
