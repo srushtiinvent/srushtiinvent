@@ -29,7 +29,7 @@ Software engineer · **MNIT Jaipur** ’26 · Nashik · Pune
 | **[LLM Gateway](https://github.com/srushtiinvent/llm-gateway)** · [live](https://llm-gateway-vy5j.onrender.com/) | One API over Gemini, Groq and OpenRouter. 1,000/1,000 served with the primary down. | Go · PostgreSQL · Docker |
 | **[Catalog Ingest](https://github.com/srushtiinvent/catalog-ingest)** · [live](https://catalog-ingest.onrender.com/) | Messy CSV, JSON and XML menus into one validated catalog. Every rejected row explained. | Python · Pydantic · FastAPI |
 | **[Job Watcher](https://github.com/srushtiinvent/job-watcher)** · [live](https://job-watcher-cphi.onrender.com/) | Watches 40 career pages, emails you when a fresher role opens. | TypeScript · React · PostgreSQL |
-| **[TraceFlow](https://srushtiinvent.github.io/traceflow/)** | Type C++, watch it become a flowchart you can step through. | React · TypeScript |
+| **[TraceFlow](https://srushtiinvent.github.io/traceflow/)** · [live](https://srushtiinvent.github.io/traceflow/) | Type C++, watch it become a flowchart you can step through. | React · TypeScript |
 
 <sub>Live demos sleep when idle, so the first click can take about 30 seconds.</sub>
 
